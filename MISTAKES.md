@@ -24,3 +24,20 @@
 | `Ich will spreche Deutsch` | После `wollen` использовать инфинитив: `Ich will Deutsch sprechen.` | Один наблюдавшийся случай; повторить самостоятельно |
 | `Ich gerne hoere Musik` | В простом главном предложении поставить спрягаемый глагол на второе место: `Ich höre gerne Musik.` | Один наблюдавшийся случай; повторить самостоятельно |
 | `это interessant und schoen Sprache` и `этот Sprache` | Сформулировать мысль полностью по-немецки; проверить артикль `die Sprache` и окончания прилагательных на примерах. | Смешение языков; исправление не проверено повторно |
+
+## Наблюдения — 11.12.2026
+
+| Ошибка | Исправление / статус |
+|---|---|
+| aber — теперь; möchte/will — могу | aber — но; möchte — хотел бы; will — хочу; kann — могу |
+| funfunddreizig | fünfunddreißig; повторить орфографию |
+| denken — благодарить | denken an — думать о; danken — благодарить; после разбора перевод верен |
+| will lebe; kann spreche Deutsch; muss arbeite; möchte höre Musik; will verstehe dich | Инфинитив в конце; после разбора 5/6 |
+| möchte zu Hause bin | möchte zu Hause sein |
+| Mir geht ist gut | Mir geht es gut |
+| hase spielt Computerspiele | habe Computerspiele gespielt |
+| Es hat Deutsch gelernt | Er hat Deutsch gelernt |
+| Was du hast heute gemacht | Was hast du heute gemacht? |
+| nicht gestern gearbeitet | gestern nicht gearbeitet при отрицании действия |
+| Haben sie Computerspiele gespielt? (обращение к друзьям) | Habt ihr Computerspiele gespielt?; после разбора местоимения 4/4 с выбором |
+| вчера вместо немецкого слова | gestern; повторить |
