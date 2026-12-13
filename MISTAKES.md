@@ -41,3 +41,17 @@
 | nicht gestern gearbeitet | gestern nicht gearbeitet при отрицании действия |
 | Haben sie Computerspiele gespielt? (обращение к друзьям) | Habt ihr Computerspiele gespielt?; после разбора местоимения 4/4 с выбором |
 | вчера вместо немецкого слова | gestern; повторить |
+
+## Наблюдения — 13.12.2026
+
+| Ошибка / наблюдение | Исправление / статус |
+|---|---|
+| möchte — могу; kann пропущено в переводе | möchte — хотел бы; kann — могу; повторить |
+| Ich mag spreche Deutsch | Ich will Deutsch sprechen; различать mögen/wollen и инфинитив |
+| ich moeche bin aus Hause | Ich möchte zu Hause sein; орфография, инфинитив, место |
+| Sie haben Musik gehoert (к друзьям) | Habt ihr Musik gehört?; устный перевод аналогичного вопроса позже верен |
+| funfunddreissig; achtundneinzig | fünfunddreißig (fuenfunddreissig); achtundneunzig |
+| Вопросительный порядок и отрицание | Was hast du gestern gemacht? и Wir haben gestern nicht gearbeitet самостоятельно верны; повторить на новых примерах |
+| denken an | Ich denke an dich самостоятельно верно; прогресс |
+| Узнавание слов без понимания целой фразы на слух | Короткие новые предложения, затем связная речь; часть устных переводов с подсказками |
+| Устное смешение habe/heiße по транскрипции | Ich habe heute nicht gearbeitet повторено по образцу; проверить самостоятельно, не считать доказанной ошибкой произношения |
